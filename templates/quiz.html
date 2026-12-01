@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- AI helped create this beginner-level quiz and feedback page. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quiz Question {{ question_number }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="card">
+        <p class="progress">Question {{ question_number }} of {{ total_questions }}</p>
+        <h1>{{ question.prompt }}</h1>
+
+        {% if error %}
+            <p class="message error" role="alert">{{ error }}</p>
+        {% endif %}
+
+        {% if not answered %}
+            <form method="POST">
+                {% for option in question.options %}
+                    <label class="answer-option">
+                        {% if question.correct_answers|length > 1 %}
+                            <input type="checkbox" name="answer" value="{{ option.label }}">
+                        {% else %}
+                            <input type="radio" name="answer" value="{{ option.label }}" required>
+                        {% endif %}
+                        {{ option.label }}. {{ option.text }}
+                    </label>
+                {% endfor %}
+                <button type="submit" name="action" value="answer">Submit Answer</button>
+            </form>
+
+            {% if hint_shown %}
+                <p class="message">Hint: {{ question.hint }}</p>
+            {% elif not hint_used %}
+                <form method="POST">
+                    <button type="submit" name="action" value="hint">Show Hint</button>
+                </form>
+            {% else %}
+                <p>You have already used your hint for this quiz.</p>
+            {% endif %}
+        {% else %}
+            {% if was_correct %}
+                <p class="message correct" role="status">Correct! Well done.</p>
+            {% else %}
+                <p class="message incorrect" role="status">
+                    Not quite. The correct answer is {{ correct_answer_text }}.
+                </p>
+            {% endif %}
+            <p>{{ question.explanation }}</p>
+
+            <form method="POST">
+                <button type="submit" name="action" value="next">
+                    {% if question_number == total_questions %}
+                        See Your Score
+                    {% else %}
+                        Next Question
+                    {% endif %}
+                </button>
+            </form>
+        {% endif %}
+    </main>
+</body>
+</html>

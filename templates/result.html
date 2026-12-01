@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- AI helped create this beginner-level result page. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quiz Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="card">
+        <h1>Your Quiz Result</h1>
+        <p>Well done, {{ user_name }}!</p>
+        <p class="score">Your score: {{ score }} out of {{ total_questions }}</p>
+        <a class="button" href="{{ url_for('new_quiz') }}">Take Quiz Again</a>
+    </main>
+</body>
+</html>

@@ -1,0 +1,85 @@
+{
+  "questions": [
+    {
+      "category": "Avengers Movies",
+      "prompt": "In Marvel's The Avengers (2012), what is the name of Thor's hammer?",
+      "options": [
+        {"label": "a", "text": "Mjolnir"},
+        {"label": "b", "text": "Stormbreaker"},
+        {"label": "c", "text": "Gungnir"},
+        {"label": "d", "text": "Hofund"}
+      ],
+      "correct_answers": ["a"],
+      "hint": "Its name starts with the letter M.",
+      "explanation": "Thor's hammer is called Mjolnir."
+    },
+    {
+      "category": "Avengers Movies",
+      "prompt": "Which alien army does Loki command during the Battle of New York in The Avengers (2012)?",
+      "options": [
+        {"label": "a", "text": "The Chitauri"},
+        {"label": "b", "text": "The Kree"},
+        {"label": "c", "text": "The Skrulls"},
+        {"label": "d", "text": "The Outriders"}
+      ],
+      "correct_answers": ["a"],
+      "hint": "They arrive through the portal above New York.",
+      "explanation": "Loki's forces in the Battle of New York are the Chitauri."
+    },
+    {
+      "category": "Avengers Movies",
+      "prompt": "In Avengers: Age of Ultron, what is the name of the artificial being who joins the Avengers?",
+      "options": [
+        {"label": "a", "text": "Ultron"},
+        {"label": "b", "text": "Vision"},
+        {"label": "c", "text": "The Other"},
+        {"label": "d", "text": "Red Skull"}
+      ],
+      "correct_answers": ["b"],
+      "hint": "He has a synthezoid body and a yellow forehead gem.",
+      "explanation": "Vision is the artificial being who joins the team in Age of Ultron."
+    },
+    {
+      "category": "Avengers Movies",
+      "prompt": "In Avengers: Infinity War, which Infinity Stone does Doctor Strange give Thanos on Titan?",
+      "options": [
+        {"label": "a", "text": "Power Stone"},
+        {"label": "b", "text": "Mind Stone"},
+        {"label": "c", "text": "Time Stone"},
+        {"label": "d", "text": "Reality Stone"}
+      ],
+      "correct_answers": ["c"],
+      "hint": "Doctor Strange keeps it inside the Eye of Agamotto.",
+      "explanation": "Doctor Strange gives Thanos the Time Stone on Titan."
+    },
+    {
+      "category": "Avengers Movies",
+      "prompt": "In Avengers: Endgame, who sacrifices herself on Vormir so Clint can obtain the Soul Stone?",
+      "options": [
+        {"label": "a", "text": "Wanda Maximoff"},
+        {"label": "b", "text": "Carol Danvers"},
+        {"label": "c", "text": "Natasha Romanoff"},
+        {"label": "d", "text": "Hope van Dyne"}
+      ],
+      "correct_answers": ["c"],
+      "hint": "She is also known as Black Widow.",
+      "explanation": "Natasha Romanoff sacrifices herself so Clint Barton can take the Soul Stone."
+    },
+    {
+      "category": "Avengers Movies",
+      "prompt": "Select all six members of the original Avengers team shown in The Avengers (2012).",
+      "options": [
+        {"label": "a", "text": "Iron Man"},
+        {"label": "b", "text": "Black Widow"},
+        {"label": "c", "text": "Falcon"},
+        {"label": "d", "text": "Thor"},
+        {"label": "e", "text": "Hawkeye"},
+        {"label": "f", "text": "Hulk"},
+        {"label": "g", "text": "Captain America"}
+      ],
+      "correct_answers": ["a", "b", "d", "e", "f", "g"],
+      "hint": "The team has six members; Falcon is not one of them.",
+      "explanation": "The original six are Iron Man, Black Widow, Thor, Hawkeye, Hulk, and Captain America."
+    }
+  ]
+}
